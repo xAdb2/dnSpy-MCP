@@ -1,0 +1,4 @@
+# Keep files byte for byte
+* -text
+*.dll binary
+*.exe binary

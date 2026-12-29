@@ -1,0 +1,7 @@
+# Third-party: download from https://github.com/dnSpy/dnSpy/releases/tag/v6.1.8
+/dnSpy-net-win64/
+/dnSpy-net-win64.zip
+
+/obj/
+/tests/out/
+__pycache__/

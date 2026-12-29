@@ -2,8 +2,6 @@
 
 Let **Claude Code** and **OpenAI Codex** drive [dnSpy](https://github.com/dnSpy/dnSpy): decompile, search, edit and debug .NET programs. 53 tools, no SDK needed.
 
-[繁體中文完整說明](README.zh-TW.md)
-
 ## Install
 
 Requires Windows x64 and Git. In PowerShell:
